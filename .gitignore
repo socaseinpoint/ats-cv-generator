@@ -1,0 +1,15 @@
+# personal data — never commit a real CV
+cv.json
+*.local.json
+
+# rendered output (disposable)
+out/
+*.pdf
+
+# ...but keep the shipped sample renders
+!examples/*.pdf
+
+# python
+__pycache__/
+*.pyc
+.venv/

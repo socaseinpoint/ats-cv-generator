@@ -1,0 +1,39 @@
+{
+  "name": "ALEX MORGAN",
+  "title": "Senior Product Designer",
+  "location": "Lisbon, Portugal (UTC+0) · Remote",
+  "contacts": [
+    { "label": "alex@example.com", "href": "mailto:alex@example.com" },
+    { "label": "linkedin.com/in/alexmorgan", "href": "https://linkedin.com/in/alexmorgan" },
+    { "label": "alexmorgan.design", "href": "https://alexmorgan.design" }
+  ],
+  "summary": "Product designer with 8+ years shaping end-to-end experiences for SaaS and consumer apps. Owns the path from research and prototyping to shipped, measured UI. Comfortable leading design systems and partnering closely with engineering.",
+  "skills": [
+    { "group": "Design", "items": "Product design, Interaction design, Design systems, Prototyping" },
+    { "group": "Research", "items": "User interviews, Usability testing, A/B testing, Surveys" },
+    { "group": "Tools", "items": "Figma, FigJam, Framer, Maze, Storybook" },
+    { "group": "Adjacent", "items": "HTML/CSS, design tokens, accessibility (WCAG)" }
+  ],
+  "experience": [
+    {
+      "role": "Senior Product Designer — Nimbus",
+      "date": "03/2022 – Present",
+      "ctx": "B2B analytics SaaS · Remote",
+      "bullets": [
+        "Led redesign of the core <strong>dashboard</strong>, lifting task-completion in usability tests (placeholder metric).",
+        "Built and maintained a <strong>design system</strong> adopted across 4 product teams.",
+        "Ran a continuous discovery cadence with weekly user interviews."
+      ]
+    },
+    {
+      "role": "Product Designer — Tideline",
+      "date": "06/2018 – 02/2022",
+      "ctx": "Consumer wellness app · Hybrid",
+      "bullets": [
+        "Shipped onboarding redesign improving activation (placeholder metric).",
+        "Owned <strong>accessibility</strong> pass to WCAG AA across primary flows."
+      ]
+    }
+  ],
+  "languages": "English (native) · Portuguese (B1) · Spanish (B1)"
+}

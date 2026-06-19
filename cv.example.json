@@ -1,0 +1,39 @@
+{
+  "name": "FIRST LAST",
+  "title": "Senior Role — Specialty",
+  "location": "City, Country (UTC±0) — remote-friendly · Remote",
+  "contacts": [
+    { "label": "you@example.com", "href": "mailto:you@example.com" },
+    { "label": "linkedin.com/in/username", "href": "https://linkedin.com/in/username" },
+    { "label": "github.com/username", "href": "https://github.com/username" }
+  ],
+  "summary": "One-paragraph professional summary. Years of experience, core stack, what you ship, and the kind of teams/roles you operate in. Keep it tight and keyword-aware for ATS.",
+  "skills": [
+    { "group": "Primary", "items": "Skill A, Skill B, Skill C, Skill D" },
+    { "group": "Backend", "items": "Language, Framework, Database, Queue, API style" },
+    { "group": "Frontend", "items": "Framework, State, Build tool, Styling" },
+    { "group": "DevOps / Infra", "items": "Container, CI/CD, Cloud, Orchestration" }
+  ],
+  "experience": [
+    {
+      "role": "Role — Company",
+      "date": "MM/YYYY – Present",
+      "ctx": "Short context: product, scale · Location / Remote",
+      "bullets": [
+        "Did <strong>X</strong> using Y to achieve Z.",
+        "Owned <strong>area</strong> end-to-end from A to B.",
+        "Built <strong>thing</strong> with measurable outcome (placeholder metric)."
+      ]
+    },
+    {
+      "role": "Role — Earlier Company",
+      "date": "MM/YYYY – MM/YYYY",
+      "ctx": "Short context · Location / Remote",
+      "bullets": [
+        "Led <strong>project</strong> with a team of N.",
+        "Shipped <strong>feature</strong> improving placeholder metric."
+      ]
+    }
+  ],
+  "languages": "Language (native) · Language (level) · Language (level)"
+}
